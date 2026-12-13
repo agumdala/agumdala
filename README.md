@@ -9,7 +9,7 @@ Currently, I build out new features for Aceprep alongside a college student team
 
 My background is in tech consulting & data analytics, but I'm taking the time to journey into building deep learning models and see what the future looks like!
 
-Tools used: Python (pandas,scikit learn,FastAPI), ReactJS, Figma, HTML, CSS Claude
+Tools used: Python (pandas,scikit learn,FastAPI), ReactJS, Figma, HTML, CSS, Claude
 <!--
 **agumdala/agumdala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
