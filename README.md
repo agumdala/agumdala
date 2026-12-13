@@ -1,7 +1,7 @@
 ## Hi there 👋
 I'm Arnav, an aspiring product manager based in Los Angeles,CA.
 
-I've spent the past 2 years leading student consulting teams to build digital solutons for small businesses/startups 
+I've spent the past 2 years leading student consulting teams to build digital solutions for small businesses/startups 
 
 Currently, I build out new features for Aceprep, my ed-tech startup, alongside a college student team + dev. tools w/ AI on the side to help me in my personal life 
 
