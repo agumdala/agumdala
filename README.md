@@ -1,11 +1,9 @@
 ## Hi there 👋
-I'm Arnav, a 22 year old aspiring product manager based in Los Angeles,CA.
+I'm Arnav, an aspiring product manager based in Los Angeles,CA.
 
-I'm an entrepreneur who's spent the past 2 years leading development for product based solutions for small businesses/startups under LMU's consulting club, as well as  my own ed-tech startup, Aceprep (aceprep.net) 
+I've spent the past 2 years leading student consulting teams to build digital solutons for small businesses/startups 
 
-I take teams through the product lifecycle (research, design, development, iteration) and experiment with new technologies with each client engagement I take on.
-
-Currently, I build out new features for Aceprep alongside a college student team, as well as create internal tools w/ AI on the side to help me in my personal life and professional development
+Currently, I build out new features for Aceprep, my ed-tech startup, alongside a college student team + dev. tools w/ AI on the side to help me in my personal life 
 
 My background is in tech consulting & data analytics, but I'm taking the time to journey into building deep learning models and see what the future looks like!
 
